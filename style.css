@@ -152,7 +152,7 @@ body {
   text-transform: uppercase;
   font-weight: var(--weight-semibold);
   cursor: pointer;
-  margin-top: 5px;
+  margin-top: 15px;
 }
 
 .warning {
